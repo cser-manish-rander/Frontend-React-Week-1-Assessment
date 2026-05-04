@@ -1,0 +1,11 @@
+{
+  "products": [
+    {
+      "name": "",
+      "friend": "",
+      "id": "GZNv2QnJYgk"
+    }
+  ],
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
